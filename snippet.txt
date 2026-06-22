@@ -1,0 +1,16 @@
+posts : list[dict] = [
+   {
+    "id" : 1,
+    "aurthor":"Silva",
+    "Title" : "Why I Love Deep Learning"
+    "Content" : "Some Bu**it of Why i love Deep Learning"
+    "Date" : "May 25 2026"
+   },
+   {
+    "id" : 2,
+    "aurthor":"Fero",
+    "Title" : "Why I Love Sleeping"
+    "Content" : "Some Bu**it of Why fero love to Sleep"
+    "Date" : "May 25 2026"
+   }
+]

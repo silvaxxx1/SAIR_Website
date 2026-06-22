@@ -1,0 +1,19 @@
+Python FastAPI Tutorial (Part 1): Getting Started - Web App + REST API
+Python FastAPI Tutorial (Part 2): HTML Frontend for Your API - Jinja2 Templates
+Python FastAPI Tutorial (Part 3): Path Parameters - Validation and Error Handling
+Python FastAPI Tutorial (Part 4): Pydantic Schemas - Request and Response Validation
+Python FastAPI Tutorial (Part 5): Adding a Database - SQLAlchemy Models and Relationships
+Python FastAPI Tutorial (Part 6): Completing CRUD - Update and Delete (PUT, PATCH, DELETE)
+Python FastAPI Tutorial (Part 7): Sync vs Async - Converting Your App to Asynchronous
+Python FastAPI Tutorial (Part 8): Routers - Organizing Routes into Modules with APIRouter
+Python FastAPI Tutorial (Part 9): Frontend Forms - Connecting JavaScript to Your API
+Python FastAPI Tutorial (Part 10): Authentication - Registration and Login with JWT
+Python FastAPI Tutorial (Part 11): Authorization - Protecting Routes and Verifying Current User
+Python FastAPI Tutorial (Part 12): File Uploads - Image Processing, Validation, and Storage
+Python FastAPI Tutorial (Part 13): Pagination - Loading More Data with Query Parameters
+Python FastAPI Tutorial (Part 14): Password Reset - Email, Tokens, and Background Tasks
+Python FastAPI Tutorial (Part 15): PostgreSQL and Alembic - Database Migrations for Production
+Python FastAPI Tutorial (Part 16): AWS S3 and Boto3 - Moving File Uploads to the Cloud
+Python FastAPI Tutorial (Part 17): Testing the API - Pytest, Fixtures, and Mocking External Services
+Python FastAPI Tutorial (Part 18): Deploy to a VPS - Security, Nginx, SSL, and Custom Domain
+Python FastAPI Tutorial (Part 19): Deploy with Docker - Serverless Containers and Custom Domain

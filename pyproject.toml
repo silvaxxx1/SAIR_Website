@@ -1,0 +1,10 @@
+[project]
+name = "silvashelf"
+version = "0.1.0"
+description = "Personal knowledge library — full-stack FastAPI app over 141 local books"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard]>=0.136.3",
+    "sqlalchemy>=2.0.50",
+    "uvicorn>=0.48.0",
+]
